@@ -3,9 +3,8 @@ $server = "localhost";
 $username = "root";
 $password = "";
 $database = "kiwi_kloset";
-$port = 3307;
 
-$con = mysqli_connect($server, $username, $password, $database, $port);
+$con = mysqli_connect($server, $username, $password, $database);
 
 if (!$con) {
     die("Connection failed: " . mysqli_connect_error());
